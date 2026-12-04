@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e239-model-policies-2026-11-25",
+  "seal": "OMEGA-000000174",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T01:14:20Z",
+  "sealed_merkle_root": "c2541bbed8a2628080ed5f8a963455bd7e6d0585d83fbf09b41ca5279c4ca947",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

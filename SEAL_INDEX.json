@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e239-model-policies-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e239-model-policies-2026-11-25/",
+   "decision_id": "fd_2f60337823094b53a42999dd",
+   "ip_flagged": 0,
+   "merkle_root": "c2541bbed8a2628080ed5f8a963455bd7e6d0585d83fbf09b41ca5279c4ca947",
+   "seal_label": "OMEGA-000000174",
+   "seal_number": 174,
+   "sealed_at": "2026-11-25T01:14:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e239_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e239.verify.v1\", \"checks\": 70, \"passed\": 70, \"failed\": [], \"witnesses_reapplied\": 591, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.00807099999"
+  }
+ }
+}
