@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e239-model-policies-2026-11-25",
+   "seal": "OMEGA-000000174",
+   "listing": "MANIFEST.json",
+   "files_verified": 16,
+   "verifier": "verify_e239_offline.py",
+   "tail": "{\"schema\": \"cain42.e239.verify.v1\", \"checks\": 70, \"passed\": 70, \"failed\": [], \"witnesses_reapplied\": 591, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.008070999999999998}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.85
+  }
+ ]
+}
